@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
-  <title>3D-мокап картонної упаковки</title>
+  <title>3D-мокап упаковки</title>
   <meta name="description" content="Автономний 3D-мокап картонної упаковки із суперсемплінгом гомографії, точними пропорціями в міліметрах, реалістичним рендерингом картону та експортом PNG високої роздільності." />
-  <meta property="og:title" content="3D-мокап картонної упаковки" />
+  <meta property="og:title" content="3D-мокап упаковки" />
   <meta property="og:description" content="Суперсемплінг гомографії • Точні пропорції в мм • Реалістичний рендеринг картонної коробки." />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -859,7 +859,7 @@
     /* Bottom Dock */
     .bottom-dock-wrap {
       flex-shrink: 0;
-      padding: 10px 14px 12px;
+      padding: 12px 16px 14px;
       background: var(--bg-app);
       border-top: 1px solid var(--border);
     }
@@ -868,21 +868,25 @@
       background: var(--bg-surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 12px 14px;
+      padding: 18px 22px;
       box-shadow: var(--shadow-sm);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 14px 18px;
+      gap: 18px 28px;
     }
 
     .dock-sliders {
       display: grid;
       grid-template-columns: repeat(2, minmax(195px, 1fr));
-      gap: 10px 16px;
+      gap: 16px 24px;
       flex: 1.5 1 430px;
       min-width: 300px;
+    }
+
+    .dock-sliders .slider-row {
+      gap: 7px;
     }
 
     .dock-sliders .slider-label {
@@ -893,7 +897,7 @@
     .dock-group {
       display: flex;
       flex-direction: column;
-      gap: 5px;
+      gap: 7px;
       flex-shrink: 0;
     }
 
@@ -953,7 +957,7 @@
     .dock-exports {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
       flex-shrink: 0;
       margin-left: auto;
     }
@@ -1077,9 +1081,13 @@
       :root {
         --sidebar-w: 308px;
       }
+      .bottom-dock {
+        padding: 16px 18px;
+        gap: 16px 22px;
+      }
       .dock-sliders {
         grid-template-columns: repeat(2, minmax(150px, 1fr));
-        gap: 8px 12px;
+        gap: 14px 18px;
         flex-basis: 340px;
       }
       .dock-exports {
@@ -1120,14 +1128,14 @@
         padding: 8px 10px;
       }
       .bottom-dock {
-        padding: 10px;
-        gap: 10px;
+        padding: 14px;
+        gap: 14px;
       }
       .dock-sliders {
         grid-template-columns: 1fr;
         flex: 1 1 100%;
         min-width: 0;
-        gap: 8px;
+        gap: 12px;
       }
       .dock-group {
         width: 100%;
@@ -1173,8 +1181,8 @@
           </svg>
         </div>
         <div class="brand-text">
-          <h1 class="brand-title">3D-мокап картонної упаковки</h1>
-          <div class="brand-subtitle">Суперсемплінг гомографії • Точні пропорції в мм</div>
+          <h1 class="brand-title">3D-мокап упаковки</h1>
+          <div class="brand-subtitle">Підготовка 3D-прев'ю пачок за розмірами в мм</div>
         </div>
       </div>
 
@@ -1192,7 +1200,7 @@
 
         <button id="btnDemo" class="btn" type="button" title="Завантажити демонстраційні макети на грані пачки">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-          <span>Демонстрація</span>
+          <span>Демо</span>
         </button>
 
         <button id="btnTheme" class="btn btn-icon" type="button" title="Перемкнути світлу/темну тему" aria-label="Перемкнути тему">
@@ -1294,7 +1302,7 @@
               <div class="face-thumb" id="thumbFront" title="Натисніть або перетягніть зображення">Білий</div>
               <div class="face-info">
                 <div class="face-name">Лицьова грань</div>
-                <div class="face-status" id="statusFront">Не вибрано (білий картон)</div>
+                <div class="face-status" id="statusFront">Не вибрано</div>
               </div>
               <div class="face-actions">
                 <button class="btn-clear-face" id="clearFront" type="button" title="Очистити лицьову грань" style="display:none" aria-label="Очистити лицьову грань">
@@ -1310,7 +1318,7 @@
               <div class="face-thumb" id="thumbSide" title="Натисніть або перетягніть зображення">Білий</div>
               <div class="face-info">
                 <div class="face-name">Бічна грань</div>
-                <div class="face-status" id="statusSide">Не вибрано (білий картон)</div>
+                <div class="face-status" id="statusSide">Не вибрано</div>
               </div>
               <div class="face-actions">
                 <button class="btn-clear-face" id="clearSide" type="button" title="Очистити бічну грань" style="display:none" aria-label="Очистити бічну грань">
@@ -1326,7 +1334,7 @@
               <div class="face-thumb" id="thumbTop" title="Натисніть або перетягніть зображення">Білий</div>
               <div class="face-info">
                 <div class="face-name">Верхня грань</div>
-                <div class="face-status" id="statusTop">Не вибрано (білий картон)</div>
+                <div class="face-status" id="statusTop">Не вибрано</div>
               </div>
               <div class="face-actions">
                 <button class="btn-clear-face" id="clearTop" type="button" title="Очистити верхню грань" style="display:none" aria-label="Очистити верхню грань">
@@ -1683,7 +1691,12 @@
       /* ================================================================
        * 4. MIPMAP PYRAMID BUILDER FOR RAZOR-SHARP TEXTURES
        * ================================================================ */
-      function buildTextureAsset(sourceCanvasOrImg, name) {
+      function isValidImageDataUrl(value) {
+        return typeof value === 'string' &&
+          /^data:image\/(?:png|jpeg|jpg|webp|gif|bmp|avif);base64,[A-Za-z0-9+/=\s]+$/i.test(value.trim());
+      }
+
+      function buildTextureAsset(sourceCanvasOrImg, name, sourceDataUrl) {
         const rawW = sourceCanvasOrImg.naturalWidth || sourceCanvasOrImg.width;
         const rawH = sourceCanvasOrImg.naturalHeight || sourceCanvasOrImg.height;
         // Clamp extreme dimensions to 2400px max side for fast smooth memory usage while preserving full print legibility
@@ -1747,11 +1760,16 @@
         tctx.imageSmoothingQuality = 'high';
         tctx.drawImage(baseCanvas, (76 - dw) * 0.5, (76 - dh) * 0.5, dw, dh);
 
+        const dataUrl = isValidImageDataUrl(sourceDataUrl)
+          ? sourceDataUrl.trim()
+          : baseCanvas.toDataURL('image/png');
+
         return {
           name: name || 'Зображення',
           width: rawW,
           height: rawH,
           thumbUrl: thumbC.toDataURL('image/jpeg', 0.86),
+          dataUrl,
           mips
         };
       }
@@ -2183,7 +2201,7 @@
        * elliptical anisotropic Jacobian filtering + horizon guard + zero heap allocations.
        * qualityMode: 0 = fast 60fps interactive, 1 = crisp idle preview (anisotropic + 4x RGSS), 2 = studio export (anisotropic + 16x stratified)
        */
-      function sampleFaceTexture(x, y, H, asset, qualityMode, outRGB, outUV) {
+      function sampleFaceTexture(x, y, H, asset, qualityMode, outRGB, outUV, singleSubpixel) {
         const denom = H.G * x + H.H * y + H.I;
         if (Math.abs(denom) < 1e-9) {
           outRGB[0] = 250; outRGB[1] = 250; outRGB[2] = 252;
@@ -2232,8 +2250,8 @@
               while (f >= 2 && l0 < maxLod) { f *= 0.5; l0++; }
             }
             const mip = mips[l0];
-            const ox = l1X >= l1Y ? 0.26 : 0;
-            const oy = l1X >= l1Y ? 0 : 0.26;
+            const ox = l1X >= l1Y ? (singleSubpixel ? 0.18 : 0.26) : 0;
+            const oy = l1X >= l1Y ? 0 : (singleSubpixel ? 0.18 : 0.26);
             const sDen1 = H.G * (x - ox) + H.H * (y - oy) + H.I;
             const sDen2 = H.G * (x + ox) + H.H * (y + oy) + H.I;
             let u1 = u0, v1 = v0, u2 = u0, v2 = v0;
@@ -2298,9 +2316,9 @@
           // Perpendicular minor axis for subtle 2D coverage on high-res export
           const px = -ey, py = ex;
 
-          const maxTaps = qualityMode === 2 ? 12 : 6;
-          const nTaps = Math.min(maxTaps, Math.max(3, Math.ceil(rawAniso)));
-          const effFoot = Math.max(minLen, majLen / nTaps) * (qualityMode === 2 ? 0.62 : 0.78);
+          const maxTaps = singleSubpixel ? (qualityMode === 2 ? 6 : 4) : (qualityMode === 2 ? 12 : 6);
+          const nTaps = Math.min(maxTaps, Math.max(singleSubpixel ? 2 : 3, Math.ceil(rawAniso * (singleSubpixel ? 0.72 : 1))));
+          const effFoot = Math.max(minLen, majLen / (singleSubpixel ? Math.max(nTaps * 2, 4) : nTaps)) * (qualityMode === 2 ? 0.62 : 0.78);
           let lod = effFoot > 1 ? Math.log2(effFoot) - 0.18 : 0;
           if (lod < 0) lod = 0;
           const l0 = Math.min(maxLod, lod | 0);
@@ -2311,10 +2329,10 @@
 
           const mip0 = mips[l0];
           const mip1 = mips[l1];
-          const span = 0.88;
+          const span = singleSubpixel ? 0.46 : 0.88;
           const invSpanDen = nTaps > 1 ? (span / (nTaps - 1)) : 0;
           const halfSpan = span * 0.5;
-          const rows = qualityMode === 2 ? 2 : 1;
+          const rows = (!singleSubpixel && qualityMode === 2) ? 2 : 1;
 
           let sr = 0, sg = 0, sb = 0;
           let totalCount = 0;
@@ -2359,8 +2377,8 @@
           return;
         }
 
-        // Near-isotropic regions: 4x RGSS (idle) or 16x stratified supersampling (export)
-        const grid = qualityMode === 2 ? STRATIFIED_16 : RGSS_4;
+        // Near-isotropic regions: exact trilinear LOD matching interior (1 tap when already inside edge SSAA loop,
+        // or 4x RGSS idle / 16x stratified export for interior pixels)
         const invGridDiv = qualityMode === 2 ? 0.30 : 0.55;
         const isoFoot = Math.max(minLen, majLen * 0.72) * invGridDiv;
 
@@ -2374,6 +2392,22 @@
         const mip0 = mips[l0];
         const mip1 = mips[l1];
 
+        if (singleSubpixel) {
+          sampleMipBilinear(mip0, u0, v0, tmpC0);
+          if (useTrilinear) {
+            sampleMipBilinear(mip1, u0, v0, tmpC1);
+            outRGB[0] = tmpC0[0] * ifrac + tmpC1[0] * frac;
+            outRGB[1] = tmpC0[1] * ifrac + tmpC1[1] * frac;
+            outRGB[2] = tmpC0[2] * ifrac + tmpC1[2] * frac;
+          } else {
+            outRGB[0] = tmpC0[0];
+            outRGB[1] = tmpC0[1];
+            outRGB[2] = tmpC0[2];
+          }
+          return;
+        }
+
+        const grid = qualityMode === 2 ? STRATIFIED_16 : RGSS_4;
         let sr = 0, sg = 0, sb = 0;
         const count = grid.length;
         for (let k = 0; k < count; k++) {
@@ -2679,12 +2713,9 @@
         // Guaranteed minimum 1.08px subpixel anti-aliasing floor so 0% edges stay razor-clean
         const bevelPx = Math.max(1.08 * resScale, rawBevelPx);
         const invBevelPx = 1 / bevelPx;
-        const crossBlendPx = Math.max(0.62 * resScale, (0.40 + 2.6 * wScale * (1.15 - 0.92 * hNorm)) * resScale);
-        // Subpixel RGB anti-aliasing width along internal face ridges (eliminates stair-stepping on colored faces)
-        const aaRidgePx = 0.78 * resScale;
-        const invAaRidgePx = 1 / aaRidgePx;
-        // Consistent smooth silhouette AA width regardless of bevelWidth or edgeHardness
-        const aaWidth = 0.96;
+        // Exact pixel-space edge/ridge supersampling band (always ~1px crisp regardless of zoom or PNG export scale)
+        const edgeBandPx = 1.12;
+        const subSilAA   = 0.22;
 
         const hex = buildRoundedHexagonData(geom.silhouette, cornerRadius, hNorm);
 
@@ -2759,6 +2790,11 @@
         const sideGlintWidthPx  = (0.68 + 0.20 * (1 - hNorm) + 0.18 * wNorm) * resScale;
         const sideGlintMaxD     = Math.max(tsLinePx * 5.2, sideGlintCenterPx + sideGlintWidthPx * 3.4);
         const sideGlintStrength = (0.110 + 0.064 * Math.min(1, kS * 1.35)) * (0.80 + 0.30 * hNorm) * (0.86 + 0.28 * wNorm);
+        // Short, razor-thin bright cardboard-thickness catchlight strips at the two corner lock tabs along the active flap edge (111.jpg)
+        const lockGlintCenterPx = ftTopAAPx * 1.95 + (0.20 + 0.22 * wNorm) * resScale;
+        const lockGlintWidthPx  = (0.56 + 0.16 * (1 - hNorm) + 0.14 * wNorm) * resScale;
+        const lockGlintMaxD     = Math.max(lipCenterPx + lipWidthPx * 3.0, lockGlintCenterPx + lockGlintWidthPx * 3.4);
+        const lockGlintStrength = (0.098 + 0.056 * Math.min(1, kS * 1.35)) * (0.82 + 0.28 * hNorm) * (0.88 + 0.24 * wNorm);
         const frontBotLineV = pxToUv(0.36, boxH, frontPxH);
         const sideBotLineV  = pxToUv(0.38, boxH, sidePxH);
 
@@ -2862,8 +2898,192 @@
         const rimFT = 0.020 * (0.45 + 0.55 * kS);
         const rimFS = 0.022 * (0.45 + 0.55 * kS);
         const doGrain = qualityMode !== 0;
+        const outerBevelSpan = bevelPx * (1.15 - 0.35 * hNorm);
+        const ssGrid = qualityMode === 0 ? RGSS_4 : STRATIFIED_16;
+        const ssCount = ssGrid.length;
+        const invSsCount = 1 / ssCount;
+        const ssXFlip = sideOnLeft ? -1 : 1;
+        const subRGB = [0, 0, 0];
 
-        // Main unified zero-seam, zero-allocation pixel rasterization loop
+        // Evaluates exact single-face artwork + lighting/bevel/seam/glint at point (sx, sy) with ZERO cross-face texture bleed
+        function evalShadedPoint(sx, sy, sSdf, faceId, dFT, dFS, dTS, singleSubpixel, outPtRGB) {
+          let r, g, b, shade;
+          let faceAsset = null;
+          let grainMMX = 0, grainMMY = 0;
+
+          // Attenuate specular highlights right at the active flap corner so dark hairlines stay crisp to exact vertices
+          const cornerClearTop  = topVis  ? smoothstep(0.4 * resScale, 2.2 * resScale, dFT) : 1.0;
+          const cornerClearSide = sideVis ? smoothstep(0.4 * resScale, 2.2 * resScale, dFS) : 1.0;
+
+          if (faceId === 0) {
+            // FRONT FACE
+            faceAsset = assetFront;
+            sampleFaceTexture(sx, sy, HFront, assetFront, qualityMode, rgbMain, uvMain, singleSubpixel);
+            const u = uvMain[0], v = uvMain[1];
+            r = rgbMain[0]; g = rgbMain[1]; b = rgbMain[2];
+            shade = evalFrontBase(u, v);
+            grainMMX = u * boxW;
+            grainMMY = v * boxH;
+
+            // Uniform fold bevel lighting along top-front edge (pure shading only — artwork stays razor-sharp to edge!)
+            if (dFT < bevelPx) {
+              const t = dFT * invBevelPx;
+              const ftRimMul = isSideFlap ? (0.95 * cornerClearSide) : 0.65;
+              shade = applyRidgeBevel(t, shade, evalTopBase(u, 1.0), rimFT * ftRimMul);
+            }
+
+            // Uniform vertical front-side ridge bevel lighting (pure shading only — artwork stays razor-sharp to edge!)
+            if (dFS < bevelPx) {
+              const t = dFS * invBevelPx;
+              const sideEdgeU = sideOnLeft ? 1.0 : (cfg.mirrorSideLeft ? 1.0 : 0.0);
+              const fsRimMul = isSideFlap ? 0.62 : cornerClearTop;
+              shade = applyRidgeBevel(t, shade, evalSideBase(sideEdgeU, v), rimFS * fsRimMul);
+            }
+
+            if (!isSideFlap) {
+              // TOP-FLAP MODE («Зверху»): continuous top-front lid tuck hairline & corner micro-notches + bottom seam
+              if (dFT < ftLinePx * 4.2) {
+                const microNotch = evalTopCornerNotch(u);
+                const creaseCore = Math.exp(-Math.pow(dFT / ftLinePx, 2));
+                const softUnderFT = 1 - smoothstep(ftLinePx * 0.5, ftLinePx * 3.8, dFT);
+                shade -= seamGain * (0.095 + 0.215 * microNotch) * creaseCore;
+                shade -= (0.014 + 0.014 * kS) * softUnderFT;
+              }
+              shade += evalFrontBottomSeam(v);
+            } else {
+              // SIDE-FLAP MODE («Збоку»): vertical tuck flap overlap strictly on active near side face (rayFS)
+              if (dFS < fsLinePx * 4.2) {
+                const microNotch = evalVertCornerNotch(v);
+                const creaseCore = Math.exp(-Math.pow(dFS / fsLinePx, 2));
+                const softUnderFS = 1 - smoothstep(fsLinePx * 0.5, fsLinePx * 3.8, dFS);
+                shade -= seamGain * (0.105 + 0.215 * microNotch) * creaseCore;
+                shade -= (0.015 + 0.014 * kS) * softUnderFS;
+              }
+            }
+          } else if (faceId === 1) {
+            // TOP FACE
+            faceAsset = assetTop;
+            sampleFaceTexture(sx, sy, HTop, assetTop, qualityMode, rgbMain, uvMain, singleSubpixel);
+            const u = uvMain[0], v = uvMain[1];
+            r = rgbMain[0]; g = rgbMain[1]; b = rgbMain[2];
+            shade = evalTopBase(u, v);
+            grainMMX = u * boxW;
+            grainMMY = v * boxD;
+
+            if (dFT < bevelPx) {
+              const t = dFT * invBevelPx;
+              const ftTopRimMul = isSideFlap ? (0.90 * cornerClearSide) : 0.55;
+              shade = applyRidgeBevel(t, shade, evalFrontBase(u, 0.0), rimFT * ftTopRimMul);
+            }
+
+            if (!isSideFlap) {
+              // TOP-FLAP MODE («Зверху»): top-front lid edge + delicate bright cardboard lip & short corner-lock catchlight strips (111.jpg)
+              if (dFT < lockGlintMaxD) {
+                const microNotch = evalTopCornerNotch(u);
+                const topHalfFT = Math.exp(-Math.pow(dFT / ftTopAAPx, 2));
+                const paperLipFT = Math.exp(-Math.pow((dFT - lipCenterPx) / lipWidthPx, 2));
+                shade -= seamGain * (0.056 + 0.135 * microNotch) * topHalfFT;
+                shade += lipGain * (1.0 - 0.45 * microNotch) * paperLipFT;
+                if (microNotch > 0.002) {
+                  const lockGlint = Math.exp(-Math.pow((dFT - lockGlintCenterPx) / lockGlintWidthPx, 2));
+                  const lockEndGuard = (sideVis ? smoothstep(tsTopAAPx * 0.55, tsTopAAPx * 1.95, dTS) : 1.0)
+                    * smoothstep(0.45 * resScale, 1.65 * resScale, sSdf);
+                  shade += lockGlintStrength * microNotch * lockEndGuard * lockGlint;
+                }
+              }
+            }
+
+            // Active top-side lid / dust-flap seam + delicate bright paperboard lip catchlight (converges cleanly at vCenter)
+            if (dTS < lipCenterPx + lipWidthPx * 3.0) {
+              const uFromFrontTop = 1 - v;
+              const sideCornerMicro = evalSideTopCornerNotch(uFromFrontTop);
+              const topHalfTS = Math.exp(-Math.pow(dTS / tsTopAAPx, 2));
+              const paperLipTS = Math.exp(-Math.pow((dTS - lipCenterPx) / lipWidthPx, 2));
+              const tsTopStrength = isSideFlap ? 0.125 : 0.145;
+              shade -= seamGain * (tsTopStrength + 0.060 * sideCornerMicro) * topHalfTS;
+              shade += lipGain * (isSideFlap ? 0.85 : 1.08) * (1.0 - 0.35 * sideCornerMicro) * paperLipTS;
+            }
+          } else {
+            // SIDE FACE
+            faceAsset = assetSide;
+            sampleFaceTexture(sx, sy, HSide, assetSide, qualityMode, rgbMain, uvMain, singleSubpixel);
+            const u = uvMain[0], v = uvMain[1];
+            r = rgbMain[0]; g = rgbMain[1]; b = rgbMain[2];
+            shade = evalSideBase(u, v);
+            grainMMX = u * boxD;
+            grainMMY = v * boxH;
+
+            if (dFS < bevelPx) {
+              const t = dFS * invBevelPx;
+              const clearTopTS = topVis ? smoothstep(0.4 * resScale, 2.2 * resScale, dTS) : 1.0;
+              const sideFsRimMul = isSideFlap ? (0.55 * clearTopTS) : clearTopTS;
+              shade = applyRidgeBevel(t, shade, evalFrontBase(sideOnLeft ? 0.0 : 1.0, v), rimFS * sideFsRimMul);
+            }
+
+            // SIDE-FLAP MODE («Збоку»): side flap overlapping lip & short corner-lock catchlight strips along vertical edge rayFS
+            if (isSideFlap && dFS < lockGlintMaxD) {
+              const microNotch = evalVertCornerNotch(v);
+              const sideHalfFS = Math.exp(-Math.pow(dFS / fsSideAAPx, 2));
+              const paperLipFS = Math.exp(-Math.pow((dFS - lipCenterPx) / lipWidthPx, 2));
+              shade -= seamGain * (0.062 + 0.145 * microNotch) * sideHalfFS;
+              shade += lipGain * 1.05 * (1.0 - 0.45 * microNotch) * paperLipFS;
+              if (microNotch > 0.002) {
+                const lockGlintFS = Math.exp(-Math.pow((dFS - lockGlintCenterPx) / lockGlintWidthPx, 2));
+                const lockEndGuardFS = (topVis ? smoothstep(tsLinePx * 1.25, tsLinePx * 2.8, dTS) : 1.0)
+                  * smoothstep(0.50 * resScale, 1.85 * resScale, sSdf);
+                shade += lockGlintStrength * microNotch * lockEndGuardFS * lockGlintFS;
+              }
+            }
+
+            // Unbroken crisp top lid overlap (top-flap) or top dust-flap seam (side-flap) + delicate bright top-edge catchlight (4.jpg)
+            if (dTS < sideGlintMaxD) {
+              const uFromFront = sideOnLeft ? (1 - u) : (cfg.mirrorSideLeft ? (1 - u) : u);
+              const sideCornerMicro = evalSideTopCornerNotch(uFromFront);
+              const taper = 1.0 - 0.08 * uFromFront;
+              const lidHairline = Math.exp(-Math.pow(dTS / tsLinePx, 2));
+              const softUnder = 1 - smoothstep(tsLinePx * 0.4, tsLinePx * 4.4, dTS);
+              const sideTopGlint = Math.exp(-Math.pow((dTS - sideGlintCenterPx) / sideGlintWidthPx, 2));
+              const glintTaper = (1.0 - 0.14 * uFromFront)
+                * smoothstep(0.55 * resScale, 2.2 * resScale, dFS)
+                * smoothstep(0.55 * resScale, 2.0 * resScale, sSdf);
+              const tsSideBase = isSideFlap ? 0.215 : 0.265;
+              const tsSideMicro = isSideFlap ? 0.075 : 0.095;
+              shade -= seamGain * (tsSideBase + tsSideMicro * sideCornerMicro) * taper * lidHairline;
+              shade -= (isSideFlap ? (0.018 + 0.018 * kS) : (0.026 + 0.024 * kS)) * taper * softUnder * (1 - 0.65 * sideTopGlint);
+              shade += sideGlintStrength * glintTaper * sideTopGlint;
+            }
+
+            // Crisp continuous bottom dust-flap / bottom lid seam along active Side face
+            shade += evalSideBottomSeam(v);
+          }
+
+          // Expressive outer silhouette edge bevel roll-off (clearly responds to bevelWidth & edgeHardness, zero artifacts at 0%)
+          if (sSdf < outerBevelSpan && kS > 0.01 && wScale > 0.01) {
+            const uOut = 1 - Math.max(0, sSdf) / outerBevelSpan;
+            const uCurve = hNorm > 0.5 ? Math.pow(uOut, 1.5 + 1.8 * hNorm) : Math.pow(uOut, 1.35);
+            shade -= uCurve * (0.036 * (1.15 - 0.45 * hNorm)) * kS * Math.min(1.85, 0.25 + 0.80 * wScale);
+          }
+
+          // Physical-mm matte cardboard micro-grain on idle/export renders (skipped during 60fps drag for zero lag)
+          let finalShade = shade;
+          if (doGrain) {
+            const paperNoise = evalPaperGrain(grainMMX, grainMMY, faceId * 31 + 7);
+            const grainStrength = faceAsset ? 0.010 : 0.016;
+            finalShade = shade * (1 + paperNoise * grainStrength);
+          }
+
+          let rr = r * finalShade;
+          let gg = g * finalShade;
+          let bb = b * finalShade;
+          if (rr < 0) rr = 0; else if (rr > 255) rr = 255;
+          if (gg < 0) gg = 0; else if (gg > 255) gg = 255;
+          if (bb < 0) bb = 0; else if (bb > 255) bb = 255;
+          outPtRGB[0] = rr;
+          outPtRGB[1] = gg;
+          outPtRGB[2] = bb;
+        }
+
+        // Main unified zero-seam, zero-allocation pixel rasterization loop with adaptive edge/ridge SSAA
         for (let py = 0; py < bh; py++) {
           const y = by0 + py + 0.5;
           const rowOff = py * stride;
@@ -2873,19 +3093,9 @@
             const idx = (rowOff + px) << 2;
 
             const sdf = evalRoundedHexSDF(x, y, hex);
-            if (sdf <= -aaWidth) {
+            if (sdf <= -edgeBandPx) {
               out[idx + 3] = 0;
               continue;
-            }
-
-            // Smooth subpixel anti-aliased alpha along G1-clean die-cut silhouette
-            let alpha = 1;
-            if (sdf < aaWidth) {
-              alpha = smoothstep(-aaWidth, aaWidth, sdf);
-              if (alpha <= 0.002) {
-                out[idx + 3] = 0;
-                continue;
-              }
             }
 
             // Partition silhouette cleanly among only the currently visible faces (zero seam, zero overlap)
@@ -2920,258 +3130,74 @@
               dFS = Math.abs(sFS);
             }
 
-            let r, g, b, shade;
-            let faceAsset = null;
-            let grainMMX = 0, grainMMY = 0;
-
-            // Attenuate specular highlights right at the active flap corner so dark hairlines stay crisp to exact vertices
-            const cornerClearTop  = topVis  ? smoothstep(0.4 * resScale, 2.2 * resScale, dFT) : 1.0;
-            const cornerClearSide = sideVis ? smoothstep(0.4 * resScale, 2.2 * resScale, dFS) : 1.0;
-
-            if (faceId === 0) {
-              // FRONT FACE
-              faceAsset = assetFront;
-              sampleFaceTexture(x, y, HFront, assetFront, qualityMode, rgbMain, uvMain);
-              const u = uvMain[0], v = uvMain[1];
-              r = rgbMain[0]; g = rgbMain[1]; b = rgbMain[2];
-              shade = evalFrontBase(u, v);
-              grainMMX = u * boxW;
-              grainMMY = v * boxH;
-
-              // Uniform fold bevel / guaranteed subpixel AA along top-front edge
-              if (dFT < bevelPx) {
-                const t = dFT * invBevelPx;
-                const ftRimMul = isSideFlap ? (0.95 * cornerClearSide) : 0.65;
-                shade = applyRidgeBevel(t, shade, evalTopBase(u, 1.0), rimFT * ftRimMul);
-
-                // Smooth artwork wrap along continuous scored top-front crease in side-flap mode
-                if (isSideFlap && dFT < crossBlendPx && HTop && (assetFront || assetTop)) {
-                  const cb = 0.42 * (1 - dFT / crossBlendPx);
-                  sampleFaceTexture(x, y, HTop, assetTop, 0, rgbAdj, uvAdj);
-                  r = r * (1 - cb) + rgbAdj[0] * cb;
-                  g = g * (1 - cb) + rgbAdj[1] * cb;
-                  b = b * (1 - cb) + rgbAdj[2] * cb;
-                }
-              }
-
-              // Exact subpixel RGB anti-aliasing along Front-Top ridge (prevents jagged/broken edges on colored top faces!)
-              if ((!isSideFlap || dFT >= crossBlendPx) && dFT < aaRidgePx && HTop && (assetFront || assetTop)) {
-                const cb = 0.48 * (1 - dFT * invAaRidgePx);
-                sampleFaceTexture(x, y, HTop, assetTop, 0, rgbAdj, uvAdj);
-                r = r * (1 - cb) + rgbAdj[0] * cb;
-                g = g * (1 - cb) + rgbAdj[1] * cb;
-                b = b * (1 - cb) + rgbAdj[2] * cb;
-              }
-
-              // Uniform vertical front-side ridge bevel with guaranteed subpixel AA
-              if (dFS < bevelPx) {
-                const t = dFS * invBevelPx;
-                const sideEdgeU = sideOnLeft ? 1.0 : (cfg.mirrorSideLeft ? 1.0 : 0.0);
-                const fsRimMul = isSideFlap ? 0.62 : cornerClearTop;
-                shade = applyRidgeBevel(t, shade, evalSideBase(sideEdgeU, v), rimFS * fsRimMul);
-
-                if (!isSideFlap && dFS < crossBlendPx && HSide && (assetFront || assetSide)) {
-                  const cb = 0.42 * (1 - dFS / crossBlendPx);
-                  sampleFaceTexture(x, y, HSide, assetSide, 0, rgbAdj, uvAdj);
-                  r = r * (1 - cb) + rgbAdj[0] * cb;
-                  g = g * (1 - cb) + rgbAdj[1] * cb;
-                  b = b * (1 - cb) + rgbAdj[2] * cb;
-                }
-              }
-
-              // Exact subpixel RGB anti-aliasing along Front-Side vertical ridge in side-flap mode
-              if (isSideFlap && dFS < aaRidgePx && HSide && (assetFront || assetSide)) {
-                const cb = 0.48 * (1 - dFS * invAaRidgePx);
-                sampleFaceTexture(x, y, HSide, assetSide, 0, rgbAdj, uvAdj);
-                r = r * (1 - cb) + rgbAdj[0] * cb;
-                g = g * (1 - cb) + rgbAdj[1] * cb;
-                b = b * (1 - cb) + rgbAdj[2] * cb;
-              }
-
-              if (!isSideFlap) {
-                // TOP-FLAP MODE («Зверху»): continuous top-front lid tuck hairline & corner micro-notches + bottom seam
-                if (dFT < ftLinePx * 4.2) {
-                  const microNotch = evalTopCornerNotch(u);
-                  const creaseCore = Math.exp(-Math.pow(dFT / ftLinePx, 2));
-                  const softUnderFT = 1 - smoothstep(ftLinePx * 0.5, ftLinePx * 3.8, dFT);
-                  shade -= seamGain * (0.095 + 0.215 * microNotch) * creaseCore;
-                  shade -= (0.014 + 0.014 * kS) * softUnderFT;
-                }
-                shade += evalFrontBottomSeam(v);
-              } else {
-                // SIDE-FLAP MODE («Збоку»): vertical tuck flap overlap strictly on active near side face (rayFS)
-                if (dFS < fsLinePx * 4.2) {
-                  const microNotch = evalVertCornerNotch(v);
-                  const creaseCore = Math.exp(-Math.pow(dFS / fsLinePx, 2));
-                  const softUnderFS = 1 - smoothstep(fsLinePx * 0.5, fsLinePx * 3.8, dFS);
-                  shade -= seamGain * (0.105 + 0.215 * microNotch) * creaseCore;
-                  shade -= (0.015 + 0.014 * kS) * softUnderFS;
-                }
-              }
-            } else if (faceId === 1) {
-              // TOP FACE
-              faceAsset = assetTop;
-              sampleFaceTexture(x, y, HTop, assetTop, qualityMode, rgbMain, uvMain);
-              const u = uvMain[0], v = uvMain[1];
-              r = rgbMain[0]; g = rgbMain[1]; b = rgbMain[2];
-              shade = evalTopBase(u, v);
-              grainMMX = u * boxW;
-              grainMMY = v * boxD;
-
-              if (dFT < bevelPx) {
-                const t = dFT * invBevelPx;
-                const ftTopRimMul = isSideFlap ? (0.90 * cornerClearSide) : 0.55;
-                shade = applyRidgeBevel(t, shade, evalFrontBase(u, 0.0), rimFT * ftTopRimMul);
-
-                if (isSideFlap && dFT < crossBlendPx && (assetFront || assetTop)) {
-                  const cb = 0.42 * (1 - dFT / crossBlendPx);
-                  sampleFaceTexture(x, y, HFront, assetFront, 0, rgbAdj, uvAdj);
-                  r = r * (1 - cb) + rgbAdj[0] * cb;
-                  g = g * (1 - cb) + rgbAdj[1] * cb;
-                  b = b * (1 - cb) + rgbAdj[2] * cb;
-                }
-              }
-
-              // Exact subpixel RGB anti-aliasing along Top-Front ridge (prevents saw-tooth edges on colored top graphics!)
-              if ((!isSideFlap || dFT >= crossBlendPx) && dFT < aaRidgePx && (assetFront || assetTop)) {
-                const cb = 0.48 * (1 - dFT * invAaRidgePx);
-                sampleFaceTexture(x, y, HFront, assetFront, 0, rgbAdj, uvAdj);
-                r = r * (1 - cb) + rgbAdj[0] * cb;
-                g = g * (1 - cb) + rgbAdj[1] * cb;
-                b = b * (1 - cb) + rgbAdj[2] * cb;
-              }
-
-              // Exact subpixel RGB anti-aliasing along Top-Side ridge
-              if (dTS < aaRidgePx && HSide && (assetTop || assetSide)) {
-                const cb = 0.48 * (1 - dTS * invAaRidgePx);
-                sampleFaceTexture(x, y, HSide, assetSide, 0, rgbAdj, uvAdj);
-                r = r * (1 - cb) + rgbAdj[0] * cb;
-                g = g * (1 - cb) + rgbAdj[1] * cb;
-                b = b * (1 - cb) + rgbAdj[2] * cb;
-              }
-
-              if (!isSideFlap) {
-                // TOP-FLAP MODE («Зверху»): top-front lid edge + delicate bright cardboard lip thickness catchlight
-                if (dFT < lipCenterPx + lipWidthPx * 3.0) {
-                  const microNotch = evalTopCornerNotch(u);
-                  const topHalfFT = Math.exp(-Math.pow(dFT / ftTopAAPx, 2));
-                  const paperLipFT = Math.exp(-Math.pow((dFT - lipCenterPx) / lipWidthPx, 2));
-                  shade -= seamGain * (0.056 + 0.135 * microNotch) * topHalfFT;
-                  shade += lipGain * (1.0 - 0.45 * microNotch) * paperLipFT;
-                }
-              }
-
-              // Active top-side lid / dust-flap seam + delicate bright paperboard lip catchlight (converges cleanly at vCenter)
-              if (dTS < lipCenterPx + lipWidthPx * 3.0) {
-                const uFromFrontTop = 1 - v;
-                const sideCornerMicro = evalSideTopCornerNotch(uFromFrontTop);
-                const topHalfTS = Math.exp(-Math.pow(dTS / tsTopAAPx, 2));
-                const paperLipTS = Math.exp(-Math.pow((dTS - lipCenterPx) / lipWidthPx, 2));
-                const tsTopStrength = isSideFlap ? 0.125 : 0.145;
-                shade -= seamGain * (tsTopStrength + 0.060 * sideCornerMicro) * topHalfTS;
-                shade += lipGain * (isSideFlap ? 0.85 : 1.08) * (1.0 - 0.35 * sideCornerMicro) * paperLipTS;
-              }
-            } else {
-              // SIDE FACE
-              faceAsset = assetSide;
-              sampleFaceTexture(x, y, HSide, assetSide, qualityMode, rgbMain, uvMain);
-              const u = uvMain[0], v = uvMain[1];
-              r = rgbMain[0]; g = rgbMain[1]; b = rgbMain[2];
-              shade = evalSideBase(u, v);
-              grainMMX = u * boxD;
-              grainMMY = v * boxH;
-
-              if (dFS < bevelPx) {
-                const t = dFS * invBevelPx;
-                const clearTopTS = topVis ? smoothstep(0.4 * resScale, 2.2 * resScale, dTS) : 1.0;
-                const sideFsRimMul = isSideFlap ? (0.55 * clearTopTS) : clearTopTS;
-                shade = applyRidgeBevel(t, shade, evalFrontBase(sideOnLeft ? 0.0 : 1.0, v), rimFS * sideFsRimMul);
-
-                if (!isSideFlap && dFS < crossBlendPx && (assetFront || assetSide)) {
-                  const cb = 0.42 * (1 - dFS / crossBlendPx);
-                  sampleFaceTexture(x, y, HFront, assetFront, 0, rgbAdj, uvAdj);
-                  r = r * (1 - cb) + rgbAdj[0] * cb;
-                  g = g * (1 - cb) + rgbAdj[1] * cb;
-                  b = b * (1 - cb) + rgbAdj[2] * cb;
-                }
-              }
-
-              // Exact subpixel RGB anti-aliasing along Side-Front vertical flap edge in side-flap mode
-              if (isSideFlap && dFS < aaRidgePx && (assetFront || assetSide)) {
-                const cb = 0.48 * (1 - dFS * invAaRidgePx);
-                sampleFaceTexture(x, y, HFront, assetFront, 0, rgbAdj, uvAdj);
-                r = r * (1 - cb) + rgbAdj[0] * cb;
-                g = g * (1 - cb) + rgbAdj[1] * cb;
-                b = b * (1 - cb) + rgbAdj[2] * cb;
-              }
-
-              // Exact subpixel RGB anti-aliasing along Side-Top ridge
-              if (dTS < aaRidgePx && HTop && (assetTop || assetSide)) {
-                const cb = 0.48 * (1 - dTS * invAaRidgePx);
-                sampleFaceTexture(x, y, HTop, assetTop, 0, rgbAdj, uvAdj);
-                r = r * (1 - cb) + rgbAdj[0] * cb;
-                g = g * (1 - cb) + rgbAdj[1] * cb;
-                b = b * (1 - cb) + rgbAdj[2] * cb;
-              }
-
-              // SIDE-FLAP MODE («Збоку»): side flap overlapping lip & top/bottom micro-notches along vertical edge rayFS
-              if (isSideFlap && dFS < lipCenterPx + lipWidthPx * 3.0) {
-                const microNotch = evalVertCornerNotch(v);
-                const sideHalfFS = Math.exp(-Math.pow(dFS / fsSideAAPx, 2));
-                const paperLipFS = Math.exp(-Math.pow((dFS - lipCenterPx) / lipWidthPx, 2));
-                shade -= seamGain * (0.062 + 0.145 * microNotch) * sideHalfFS;
-                shade += lipGain * 1.05 * (1.0 - 0.45 * microNotch) * paperLipFS;
-              }
-
-              // Unbroken crisp top lid overlap (top-flap) or top dust-flap seam (side-flap) + delicate bright top-edge catchlight (4.jpg)
-              if (dTS < sideGlintMaxD) {
-                const uFromFront = sideOnLeft ? (1 - u) : (cfg.mirrorSideLeft ? (1 - u) : u);
-                const sideCornerMicro = evalSideTopCornerNotch(uFromFront);
-                const taper = 1.0 - 0.08 * uFromFront;
-                const lidHairline = Math.exp(-Math.pow(dTS / tsLinePx, 2));
-                const softUnder = 1 - smoothstep(tsLinePx * 0.4, tsLinePx * 4.4, dTS);
-                const sideTopGlint = Math.exp(-Math.pow((dTS - sideGlintCenterPx) / sideGlintWidthPx, 2));
-                const glintTaper = (1.0 - 0.14 * uFromFront)
-                  * smoothstep(0.55 * resScale, 2.2 * resScale, dFS)
-                  * smoothstep(0.55 * resScale, 2.0 * resScale, sdf);
-                const tsSideBase = isSideFlap ? 0.215 : 0.265;
-                const tsSideMicro = isSideFlap ? 0.075 : 0.095;
-                shade -= seamGain * (tsSideBase + tsSideMicro * sideCornerMicro) * taper * lidHairline;
-                shade -= (isSideFlap ? (0.018 + 0.018 * kS) : (0.026 + 0.024 * kS)) * taper * softUnder * (1 - 0.65 * sideTopGlint);
-                shade += sideGlintStrength * glintTaper * sideTopGlint;
-              }
-
-              // Crisp continuous bottom dust-flap / bottom lid seam along active Side face
-              shade += evalSideBottomSeam(v);
+            // Fast interior path (~96-97% of pixels): 100% opaque & strictly inside a single face
+            if (sdf >= edgeBandPx && dFT >= edgeBandPx && dFS >= edgeBandPx && dTS >= edgeBandPx) {
+              evalShadedPoint(x, y, sdf, faceId, dFT, dFS, dTS, false, subRGB);
+              out[idx]     = subRGB[0] + 0.5;
+              out[idx + 1] = subRGB[1] + 0.5;
+              out[idx + 2] = subRGB[2] + 0.5;
+              out[idx + 3] = 255;
+              continue;
             }
 
-            // Expressive outer silhouette edge bevel roll-off (clearly responds to bevelWidth & edgeHardness, zero artifacts at 0%)
-            const outerBevelSpan = bevelPx * (1.15 - 0.35 * hNorm);
-            if (sdf < outerBevelSpan && kS > 0.01 && wScale > 0.01) {
-              const uOut = 1 - Math.max(0, sdf) / outerBevelSpan;
-              const uCurve = hNorm > 0.5 ? Math.pow(uOut, 1.5 + 1.8 * hNorm) : Math.pow(uOut, 1.35);
-              shade -= uCurve * (0.036 * (1.15 - 0.45 * hNorm)) * kS * Math.min(1.85, 0.25 + 0.80 * wScale);
+            // Adaptive edge & ridge subpixel supersampling (4x RGSS interactive / 16x stratified idle & export):
+            // Eliminates all stair-stepping along angled edges/ridges while keeping printed artwork 100% razor-sharp!
+            let sumR = 0, sumG = 0, sumB = 0, sumA = 0;
+            const checkSil = sdf < edgeBandPx;
+            for (let k = 0; k < ssCount; k++) {
+              const sx = x + ssGrid[k][0] * ssXFlip;
+              const sy = y + ssGrid[k][1];
+              const sSdf = checkSil ? evalRoundedHexSDF(sx, sy, hex) : sdf;
+              let subAlpha = 1;
+              if (checkSil) {
+                if (sSdf <= -subSilAA) continue;
+                if (sSdf < subSilAA) subAlpha = smoothstep(-subSilAA, subSilAA, sSdf);
+              }
+
+              let sFace = 0;
+              let sdFT = Infinity, sdFS = Infinity, sdTS = Infinity;
+              if (topVis && sideVis) {
+                const sFT = (sx - rayFT.ax) * rayFT.nx + (sy - rayFT.ay) * rayFT.ny;
+                const sFS = (sx - rayFS.ax) * rayFS.nx + (sy - rayFS.ay) * rayFS.ny;
+                const sTS = (sx - rayTS.ax) * rayTS.nx + (sy - rayTS.ay) * rayTS.ny;
+                if (sideOnLeft) {
+                  if (sFT >= 0 && sFS <= 0) sFace = 0;
+                  else if (sFT < 0 && sTS >= 0) sFace = 1;
+                  else sFace = 2;
+                } else {
+                  if (sFT <= 0 && sFS >= 0) sFace = 0;
+                  else if (sFT > 0 && sTS <= 0) sFace = 1;
+                  else sFace = 2;
+                }
+                sdFT = Math.abs(sFT);
+                sdFS = Math.abs(sFS);
+                sdTS = Math.abs(sTS);
+              } else if (topVis) {
+                const sFT = (sx - rayFT.ax) * rayFT.nx + (sy - rayFT.ay) * rayFT.ny;
+                sFace = sFT >= 0 ? 0 : 1;
+                sdFT = Math.abs(sFT);
+              } else if (sideVis) {
+                const sFS = (sx - rayFS.ax) * rayFS.nx + (sy - rayFS.ay) * rayFS.ny;
+                sFace = (sideOnLeft ? (sFS <= 0) : (sFS >= 0)) ? 0 : 2;
+                sdFS = Math.abs(sFS);
+              }
+
+              evalShadedPoint(sx, sy, sSdf, sFace, sdFT, sdFS, sdTS, true, subRGB);
+              sumR += subRGB[0] * subAlpha;
+              sumG += subRGB[1] * subAlpha;
+              sumB += subRGB[2] * subAlpha;
+              sumA += subAlpha;
             }
 
-            // Physical-mm matte cardboard micro-grain on idle/export renders (skipped during 60fps drag for zero lag)
-            let finalShade = shade;
-            if (doGrain) {
-              const paperNoise = evalPaperGrain(grainMMX, grainMMY, faceId * 31 + 7);
-              const grainStrength = faceAsset ? 0.010 : 0.016;
-              finalShade = shade * (1 + paperNoise * grainStrength);
+            const alpha = sumA * invSsCount;
+            if (alpha <= 0.002) {
+              out[idx + 3] = 0;
+              continue;
             }
-
-            let rr = r * finalShade;
-            let gg = g * finalShade;
-            let bb = b * finalShade;
-
-            if (rr < 0) rr = 0; else if (rr > 255) rr = 255;
-            if (gg < 0) gg = 0; else if (gg > 255) gg = 255;
-            if (bb < 0) bb = 0; else if (bb > 255) bb = 255;
-
-            out[idx]     = rr + 0.5;
-            out[idx + 1] = gg + 0.5;
-            out[idx + 2] = bb + 0.5;
+            const invSumA = 1 / sumA;
+            out[idx]     = sumR * invSumA + 0.5;
+            out[idx + 1] = sumG * invSumA + 0.5;
+            out[idx + 2] = sumB * invSumA + 0.5;
             out[idx + 3] = (alpha * 255 + 0.5) | 0;
           }
         }
@@ -3311,7 +3337,7 @@
           } else {
             ui.card.classList.remove('has-image');
             ui.thumb.textContent = 'Білий';
-            ui.status.textContent = 'Не вибрано (білий картон)';
+            ui.status.textContent = 'Не вибрано';
             ui.clear.style.display = 'none';
           }
         });
@@ -3346,16 +3372,17 @@
         }
         const reader = new FileReader();
         reader.onload = () => {
+          const dataUrl = typeof reader.result === 'string' ? reader.result : '';
           const img = new Image();
           img.onload = () => {
-            state.faces[faceKey] = buildTextureAsset(img, file.name);
+            state.faces[faceKey] = buildTextureAsset(img, file.name, dataUrl);
             updateFacesUI();
             scheduleRender(false);
             const names = { front: 'лицьову грань', side: 'бічну грань', top: 'верхню грань' };
             showToast(`Завантажено макет на ${names[faceKey]}`);
           };
           img.onerror = () => showToast('Не вдалося прочитати зображення');
-          img.src = reader.result;
+          img.src = dataUrl;
         };
         reader.readAsDataURL(file);
       }
@@ -3448,53 +3475,142 @@
         }, 25);
       }
 
-      function exportPresetJson() {
-        const preset = {
-          app: '3D-мокап картонної упаковки',
-          version: 2,
-          bevelScaleVersion: 2,
-          exportedAt: new Date().toISOString(),
-          settings: {
-            direction: state.direction,
-            yaw: state.yaw,
-            pitch: state.pitch,
-            fov: state.fov,
-            zoom: Number(state.zoom.toFixed(3)),
-            widthMm: state.widthMm,
-            heightMm: state.heightMm,
-            depthMm: state.depthMm,
-            flapPosition: state.flapPosition,
-            mirrorSideLeft: state.mirrorSideLeft,
-            shading: state.shading,
-            shadow: state.shadow,
-            edgeHardness: state.edgeHardness,
-            bevelWidth: state.bevelWidth,
-            bgMode: state.bgMode,
-            bgColor: state.bgColor,
-            exportRes: state.exportRes
-          },
-          saves: state.saves
+      function serializeFaceAsset(asset) {
+        if (!asset || !isValidImageDataUrl(asset.dataUrl)) return null;
+        return {
+          name: asset.name || 'Зображення',
+          width: asset.width,
+          height: asset.height,
+          dataUrl: asset.dataUrl
         };
-
-        const blob = new Blob([JSON.stringify(preset, null, 2)], { type: 'application/json' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = `mockup-preset-${state.widthMm}x${state.heightMm}x${state.depthMm}mm.json`;
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        URL.revokeObjectURL(url);
-        showToast('Налаштування сцени збережено у JSON');
       }
+
+      function sanitizeSaveSlot(slotData) {
+        if (!slotData || typeof slotData !== 'object') return null;
+        return {
+          direction: slotData.direction === 'right' ? 'right' : 'left',
+          yaw: clamp(Math.round(typeof slotData.yaw === 'number' ? slotData.yaw : DEFAULTS.yaw), 6, 74),
+          pitch: clamp(Math.round(typeof slotData.pitch === 'number' ? slotData.pitch : DEFAULTS.pitch), 4, 45),
+          fov: clamp(Math.round(typeof slotData.fov === 'number' ? slotData.fov : DEFAULTS.fov), 12, 58),
+          zoom: clamp(typeof slotData.zoom === 'number' ? slotData.zoom : DEFAULTS.zoom, 0.55, 2.4)
+        };
+      }
+
+      function exportPresetJson() {
+        try {
+          const facesPayload = {
+            front: serializeFaceAsset(state.faces.front),
+            side: serializeFaceAsset(state.faces.side),
+            top: serializeFaceAsset(state.faces.top)
+          };
+          const preset = {
+            app: '3D-мокап картонної упаковки',
+            version: 3,
+            bevelScaleVersion: 2,
+            exportedAt: new Date().toISOString(),
+            settings: {
+              direction: state.direction,
+              yaw: state.yaw,
+              pitch: state.pitch,
+              fov: state.fov,
+              zoom: Number(state.zoom.toFixed(3)),
+              widthMm: state.widthMm,
+              heightMm: state.heightMm,
+              depthMm: state.depthMm,
+              flapPosition: state.flapPosition,
+              mirrorSideLeft: state.mirrorSideLeft,
+              shading: state.shading,
+              shadow: state.shadow,
+              edgeHardness: state.edgeHardness,
+              bevelWidth: state.bevelWidth,
+              bgMode: state.bgMode,
+              bgColor: state.bgColor,
+              exportRes: state.exportRes
+            },
+            faces: facesPayload,
+            saves: state.saves
+          };
+
+          const blob = new Blob([JSON.stringify(preset, null, 2)], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `mockup-preset-${state.widthMm}x${state.heightMm}x${state.depthMm}mm.json`;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(() => URL.revokeObjectURL(url), 2000);
+
+          const hasEmbeddedImages = !!(facesPayload.front || facesPayload.side || facesPayload.top);
+          showToast(hasEmbeddedImages
+            ? 'Пресет і зображення граней збережено у JSON'
+            : 'Налаштування сцени збережено у JSON');
+        } catch (_) {
+          showToast('Помилка під час експорту JSON');
+        }
+      }
+
+      let presetImportSeq = 0;
 
       function importPresetJson(file) {
         if (!file) return;
+        const jobId = ++presetImportSeq;
         const reader = new FileReader();
-        reader.onload = () => {
+        reader.onerror = () => {
+          if (jobId === presetImportSeq) {
+            showToast('Не вдалося прочитати файл JSON');
+          }
+        };
+        reader.onload = async () => {
+          els.btnImportJson.disabled = true;
           try {
             const parsed = JSON.parse(String(reader.result));
-            const s = parsed.settings || parsed;
+            if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+              throw new Error('Invalid JSON structure');
+            }
+
+            // Pre-decode embedded face images before mutating state so a broken JSON leaves state clean
+            const hasFacesObj = !!(parsed.faces && typeof parsed.faces === 'object' && !Array.isArray(parsed.faces));
+            const faceKeys = ['front', 'side', 'top'];
+            const decodedFaces = {};
+            let restoredImagesCount = 0;
+            let failedImagesCount = 0;
+
+            if (hasFacesObj) {
+              await Promise.all(faceKeys.map(async (key) => {
+                if (!Object.prototype.hasOwnProperty.call(parsed.faces, key)) return;
+                const entry = parsed.faces[key];
+                if (entry === null || entry === undefined || entry === '') {
+                  decodedFaces[key] = null;
+                  return;
+                }
+                const rawDataUrl = typeof entry === 'string'
+                  ? entry
+                  : (typeof entry === 'object' ? (entry.dataUrl || entry.url || '') : '');
+                const rawName = (typeof entry === 'object' && typeof entry.name === 'string' && entry.name.trim())
+                  ? entry.name.trim().slice(0, 160)
+                  : 'Зображення';
+
+                if (!isValidImageDataUrl(rawDataUrl)) {
+                  decodedFaces[key] = null;
+                  failedImagesCount += 1;
+                  return;
+                }
+                try {
+                  const cleanUrl = rawDataUrl.trim();
+                  const img = await loadImageFromUrl(cleanUrl);
+                  decodedFaces[key] = buildTextureAsset(img, rawName, cleanUrl);
+                  restoredImagesCount += 1;
+                } catch (_) {
+                  decodedFaces[key] = null;
+                  failedImagesCount += 1;
+                }
+              }));
+            }
+
+            if (jobId !== presetImportSeq) return;
+
+            const s = (parsed.settings && typeof parsed.settings === 'object') ? parsed.settings : parsed;
             const isNewBevelScale = (parsed.bevelScaleVersion >= 2) || (parsed.version >= 2);
             if (s.direction === 'left' || s.direction === 'right') state.direction = s.direction;
             if (typeof s.yaw === 'number') state.yaw = clamp(Math.round(s.yaw), 6, 74);
@@ -3520,18 +3636,37 @@
             if (s.exportRes === 1200 || s.exportRes === 1800 || s.exportRes === 2400) state.exportRes = s.exportRes;
 
             if (parsed.saves && typeof parsed.saves === 'object') {
-              if (parsed.saves[1]) parsed.saves[1].pitch = clamp(Math.round(parsed.saves[1].pitch || 22), 4, 45);
-              if (parsed.saves[2]) parsed.saves[2].pitch = clamp(Math.round(parsed.saves[2].pitch || 22), 4, 45);
-              state.saves[1] = parsed.saves[1] || null;
-              state.saves[2] = parsed.saves[2] || null;
+              state.saves[1] = sanitizeSaveSlot(parsed.saves[1]);
+              state.saves[2] = sanitizeSaveSlot(parsed.saves[2]);
               persistSavesToSession();
+            }
+
+            if (hasFacesObj) {
+              faceKeys.forEach((key) => {
+                if (Object.prototype.hasOwnProperty.call(decodedFaces, key)) {
+                  state.faces[key] = decodedFaces[key];
+                }
+              });
             }
 
             updateAllControlsUI();
             scheduleRender(false);
-            showToast('Пресет JSON успішно застосовано');
+
+            if (failedImagesCount > 0) {
+              showToast('Пресет застосовано, але частину зображень не вдалося завантажити');
+            } else if (restoredImagesCount > 0) {
+              showToast('Пресет і зображення граней успішно застосовано');
+            } else {
+              showToast('Пресет JSON успішно застосовано');
+            }
           } catch (_) {
-            showToast('Некоректний формат файлу JSON');
+            if (jobId === presetImportSeq) {
+              showToast('Некоректний формат файлу JSON');
+            }
+          } finally {
+            if (jobId === presetImportSeq) {
+              els.btnImportJson.disabled = false;
+            }
           }
         };
         reader.readAsText(file);
@@ -3572,9 +3707,9 @@
               loadImageFromUrl(DEMO_FACES.top.url)
             ]);
             demoAssetCache = {
-              front: buildTextureAsset(frontImg, DEMO_FACES.front.name),
-              side:  buildTextureAsset(sideImg,  DEMO_FACES.side.name),
-              top:   buildTextureAsset(topImg,   DEMO_FACES.top.name)
+              front: buildTextureAsset(frontImg, DEMO_FACES.front.name, DEMO_FACES.front.url),
+              side:  buildTextureAsset(sideImg,  DEMO_FACES.side.name,  DEMO_FACES.side.url),
+              top:   buildTextureAsset(topImg,   DEMO_FACES.top.name,   DEMO_FACES.top.url)
             };
           }
           state.widthMm = 100;
